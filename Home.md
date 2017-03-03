@@ -4,7 +4,7 @@ Here few hints about this babel `transform-class` plugin
 
 ## Polyfills
 
-The more simple way to get the polyfills your target platform potentially needs with this plugin is probably to use [Polyfill.io](https://polyfill.io/v2/docs/):
+The most simple way to get the polyfills your target platform potentially needs with this plugin is probably to use [Polyfill.io](https://polyfill.io/v2/docs/):
 ```html
 <script src="https://cdn.polyfill.io/v2/polyfill.min.js?features=Object.create,Object.assign"></script>
 ```
